@@ -1,0 +1,32 @@
+﻿  OOPCourse10.cpp
+C:\Users\Dell\source\repos\OOPCourse10\OOPCourse10\clsString.h(43,25): warning C4267: 'return': conversion from 'size_t' to 'short', possible loss of data
+C:\Users\Dell\source\repos\OOPCourse10\OOPCourse10\clsString.h(48,29): warning C4267: 'return': conversion from 'size_t' to 'short', possible loss of data
+C:\Users\Dell\source\repos\OOPCourse10\OOPCourse10\clsString.h(60,30): warning C4267: '=': conversion from 'size_t' to 'short', possible loss of data
+C:\Users\Dell\source\repos\OOPCourse10\OOPCourse10\clsString.h(197,29): warning C4267: 'return': conversion from 'size_t' to 'short', possible loss of data
+C:\Users\Dell\source\repos\OOPCourse10\OOPCourse10\clsString.h(328,30): warning C4267: '=': conversion from 'size_t' to 'short', possible loss of data
+C:\Users\Dell\source\repos\OOPCourse10\OOPCourse10\clsString.h(376,22): warning C4267: 'initializing': conversion from 'size_t' to 'short', possible loss of data
+C:\Users\Dell\source\repos\OOPCourse10\OOPCourse10\clsInputValidate.h(115,16): warning C4244: 'initializing': conversion from 'double' to 'float', possible loss of data
+C:\Users\Dell\source\repos\OOPCourse10\OOPCourse10\clsInputValidate.h(119,26): warning C4244: '=': conversion from 'double' to 'float', possible loss of data
+C:\Users\Dell\source\repos\OOPCourse10\OOPCourse10\clsUtil.h(64,5): warning C4102: 'defualt': unreferenced label
+C:\Users\Dell\source\repos\OOPCourse10\OOPCourse10\clsUser.h(190,12): warning C4240: nonstandard extension used: access to 'clsUser::stLoginRegisterRecord' now defined to be 'public', previously it was defined to be 'private'
+C:\Users\Dell\source\repos\OOPCourse10\OOPCourse10\clsUser.h(30,81): warning C4244: 'argument': conversion from 'double' to 'int', possible loss of data
+C:\Users\Dell\source\repos\OOPCourse10\OOPCourse10\clsBankClient.h(209,12): warning C4240: nonstandard extension used: access to 'clsBankClient::stTransferLog' now defined to be 'public', previously it was defined to be 'private'
+C:\Users\Dell\source\repos\OOPCourse10\OOPCourse10\clsBankClient.h(30,65): warning C4244: 'argument': conversion from 'double' to 'float', possible loss of data
+C:\Users\Dell\source\repos\OOPCourse10\OOPCourse10\clsBankClient.h(199,42): warning C4244: '=': conversion from 'int' to 'float', possible loss of data
+C:\Users\Dell\source\repos\OOPCourse10\OOPCourse10\clsBankClient.h(200,36): warning C4244: '=': conversion from 'int' to 'float', possible loss of data
+C:\Users\Dell\source\repos\OOPCourse10\OOPCourse10\clsBankClient.h(201,35): warning C4244: '=': conversion from 'int' to 'float', possible loss of data
+C:\Users\Dell\source\repos\OOPCourse10\OOPCourse10\clsBankClient.h(423,28): warning C4244: '+=': conversion from 'double' to 'float', possible loss of data
+C:\Users\Dell\source\repos\OOPCourse10\OOPCourse10\clsBankClient.h(431,31): warning C4244: '-=': conversion from 'double' to 'float', possible loss of data
+C:\Users\Dell\source\repos\OOPCourse10\OOPCourse10\clsBankClient.h(445,43): warning C4244: 'argument': conversion from 'double' to 'float', possible loss of data
+C:\Users\Dell\source\repos\OOPCourse10\OOPCourse10\clsAddNewClientScreen.h(30,66): warning C4244: 'argument': conversion from 'double' to 'float', possible loss of data
+C:\Users\Dell\source\repos\OOPCourse10\OOPCourse10\clsUpdateClientScreen.h(47,66): warning C4244: 'argument': conversion from 'double' to 'float', possible loss of data
+C:\Users\Dell\source\repos\OOPCourse10\OOPCourse10\clsTotalBalancesScreen.h(57,82): warning C4244: 'argument': conversion from 'double' to 'int', possible loss of data
+C:\Users\Dell\source\repos\OOPCourse10\OOPCourse10\clsTransferScreen.h(5,9): warning C4067: unexpected tokens following preprocessor directive - expected a newline
+C:\Users\Dell\source\repos\OOPCourse10\OOPCourse10\clsTransferScreen.h(43,51): warning C4244: '=': conversion from 'double' to 'float', possible loss of data
+C:\Users\Dell\source\repos\OOPCourse10\OOPCourse10\clsTransferScreen.h(48,55): warning C4244: '=': conversion from 'double' to 'float', possible loss of data
+C:\Users\Dell\source\repos\OOPCourse10\OOPCourse10\clsCurrency.h(24,20): warning C4244: 'argument': conversion from 'double' to 'float', possible loss of data
+C:\Users\Dell\source\repos\OOPCourse10\OOPCourse10\clsUpdateCurrencyRateScreen.h(26,16): warning C4244: 'return': conversion from 'double' to 'short', possible loss of data
+C:\Users\Dell\source\repos\OOPCourse10\OOPCourse10\clsBankClient.h(378,1): warning C4715: 'clsBankClient::Save': not all control paths return a value
+C:\Users\Dell\source\repos\OOPCourse10\OOPCourse10\clsBankClient.h(435,1): warning C4715: 'clsBankClient::Withdraw': not all control paths return a value
+C:\Users\Dell\source\repos\OOPCourse10\OOPCourse10\clsUser.h(364,1): warning C4715: 'clsUser::Save': not all control paths return a value
+  OOPCourse10.vcxproj -> C:\Users\Dell\source\repos\OOPCourse10\x64\Debug\OOPCourse10.exe
